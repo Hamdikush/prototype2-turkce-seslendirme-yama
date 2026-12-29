@@ -1,4 +1,4 @@
-# Prototype 2 Türkçe Yama (Dublaj + Yazı)
+# Prototype 2 Türkçe Yama ve Türkçe Seslendirme (Dublaj)
 
 Prototype 2'nin Steam sürümü için Türkçe yazı ve Türkçe seslendirme yaması.
 
