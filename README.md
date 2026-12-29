@@ -2,6 +2,8 @@
 
 Prototype 2'nin Steam sürümü için Türkçe yazı ve Türkçe seslendirme yaması.
 
+**Durum: hikâye ve görevlerde yaklaşık %99 Türkçe.** Küçük eksikler var, aşağıda yazıyor.
+
 ## İndir
 
 [**Prototype2_Turkce_Yama.exe**](../../releases/latest) (yaklaşık 311 MB)
@@ -12,7 +14,14 @@ Prototype 2'nin Steam sürümü için Türkçe yazı ve Türkçe seslendirme yam
 - Ara sahneler, anı videoları ve ilk oyunun özeti
 - Görev konuşmaları, telsizler, telefonlar ve anonslar
 
-**İngilizce kalanlar:** sokaktaki siviller, asker ve pilotların kısa bağırışları. Nefes, çığlık gibi sözsüz sesler orijinaldir.
+## Bilinen eksikler
+
+- Bazı yerlerde ufak ses kaymaları var, konuşma görüntüyle tam oturmayabilir.
+- Bazı replikler eksik ya da İngilizce kalmış olabilir.
+- Sokaktaki siviller ile asker ve pilotların kısa bağırışları İngilizce.
+- Nefes, çığlık gibi sözsüz sesler bilerek orijinal bırakıldı.
+
+Bu eksikler için yeni bir güncelleme planlanmıyor.
 
 ## Kurulum
 
@@ -37,4 +46,4 @@ Steam'de oyuna sağ tıkla > Özellikler > Yüklü Dosyalar > **Dosya bütünlü
 - Oyun dahil değildir, yasal Steam sürümü gerekir. Oyunun adı ve içeriği hak sahiplerine aittir.
 - Sesler yapay zekâ ile üretilmiştir.
 - Küfürler sansürsüzdür (18+).
-- Yeni bir yamadır, her bölümü oyun içinde denenmedi. Hata görürsen **Issues** kısmına yaz.
+- Her bölümü oyun içinde denenmedi.
