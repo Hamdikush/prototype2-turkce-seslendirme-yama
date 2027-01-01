@@ -2,30 +2,33 @@
 
 Prototype 2'nin Steam sürümü için Türkçe yazı ve Türkçe seslendirme yaması.
 
-**Durum: hikâye ve görevlerde yaklaşık %99 Türkçe.** Küçük eksikler var, aşağıda yazıyor.
+**Durum: yaklaşık %99 Türkçe.** Küçük eksikler var, aşağıda yazıyor.
 
 ## İndir
 
-[**Prototype2_Turkce_Yama.exe**](../../releases/latest) (yaklaşık 311 MB)
+[**Prototype2_Turkce_Yama.exe**](../../releases/latest) (yaklaşık 1,1 GB)
 
-## Neler Türkçe?
+## Tam olanlar
 
-- Altyazılar, menüler, görev başlıkları ve yetenekler
-- Ara sahneler, anı videoları ve ilk oyunun özeti
-- Görev konuşmaları, telsizler, telefonlar ve anonslar
+- **Yazılar:** altyazılar, menüler, görev başlıkları, yetenekler
+- **Videolar:** konuşma olan 93 videonun hepsi (ara sahneler, anılar, ilk oyunun özeti)
+- **Görevler:** görev konuşmaları, telsizler, telefonlar, anonslar
+- **Serbest dolaşım (1.2 ile geldi):** Red Crown telsizi, pilotlar, askerler, sokaktaki siviller, Gentek çalışanları, Heller'ın sürüye verdiği emirler
 
-## Bilinen eksikler
+Oyunda İngilizce konuşulduğunu tespit ettiğimiz bütün ses kayıtları seslendirildi.
+
+## Eksikler ve kusurlar
 
 - Bazı yerlerde ufak ses kaymaları var, konuşma görüntüyle tam oturmayabilir.
-- Bazı replikler eksik ya da İngilizce kalmış olabilir.
-- Sokaktaki siviller ile asker ve pilotların kısa bağırışları İngilizce.
-- Nefes, çığlık gibi sözsüz sesler bilerek orijinal bırakıldı.
-
-Bu eksikler için yeni bir güncelleme planlanmıyor.
+- Siviller, askerler ve pilotların çoğu, duruma uygun Türkçe cümleler söyler. Bunlar İngilizcesinin birebir çevirisi değildir.
+- Sokakta aynı cümleyi birkaç kişiden duyabilirsin. Çok kısa bazı bağırışlar hızlı gelebilir.
+- Bir ara sahnenin arka planında çok kısık bir İngilizce telsiz sesi kaldı.
+- Gözden kaçmış tek tük İngilizce replik olabilir.
+- Nefes, çığlık, gülme gibi sözsüz sesler bilerek orijinal bırakıldı.
 
 ## Kurulum
 
-1. Steam'de oyunun dili **İngilizce** olsun. Diskte en az 1,5 GB boş yer bırak.
+1. Steam'de oyunun dili **İngilizce** olsun. Diskte en az 3 GB boş yer bırak.
 2. Oyunu kapat, `Prototype2_Turkce_Yama.exe` dosyasını aç.
 3. Program oyunu kendi bulur. Bulamazsa **Seç...** deyip `prototype2.exe` dosyasının olduğu klasörü göster.
 4. **Kur** düğmesine bas ve bitmesini bekle.
